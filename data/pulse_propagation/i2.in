@@ -1,0 +1,6 @@
+broadcaster -> a, c
+%a -> inv, con
+&inv -> b,c
+%b -> con
+%c -> con
+&con -> output

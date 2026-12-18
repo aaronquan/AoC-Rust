@@ -43,6 +43,9 @@ fn main() {
     //2026
     //years::y2026::d1::run();
     //years::y2026::d2::run();
-    years::y2026::d3::run();
+    //years::y2026::d3::run();
+    //years::y2026::d4::run();
+    //years::y2026::d5::run();
+    years::y2026::d6::run();
 }
 
